@@ -60,7 +60,7 @@ To run Dial8 locally on your Mac:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/dial8-open-source.git
+   git clone https://github.com/liamadsr/dial8-open-source.git
    cd dial8-open-source
    ```
 
@@ -94,7 +94,7 @@ To run Dial8 locally on your Mac:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/dial8-open-source.git
+git clone https://github.com/liamadsr/dial8-open-source.git
 cd dial8-open-source
 
 # Open in Xcode
